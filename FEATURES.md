@@ -13,7 +13,7 @@ Status tags:
 - **Locked not built** — agreed, not in this release.
 - **Deferred** — agreed, parked.
 
-Mock paths point to `docs/mockups/` in this repo; the source folders are `/workspace/sow-mockups/` on the build box. All mocks use made-up names only.
+Mock paths for earlier (v0.6–v0.8 / G5d) stills point to `docs/mockups/` in this repo; the source folders are `/workspace/sow-mockups/` on the build box. Locked RDs2 mocks live in agent-common, not in this repo: https://github.com/steph1420/agent-common/tree/main/handovers/lfps-sow/assets/locked-rds2-20261110/ (full GitHub URLs on the matching **Mock** lines). All mocks use made-up names only.
 
 House rules that apply to every feature:
 - Driftline works with the **test copy** sheet only. The live sheet is refused in code.
@@ -35,7 +35,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - Swipe sideways: next or previous subject in the current scope (stops at the ends unless loop is on).
 - **Rules:** Favourites, scope and loop are remembered on this device. LISTS shows only a disabled “+ New list” (see Locked not built).
 - **Data:** favourites and scope on this device; class and subject lists come from the sheet (or demo).
-- **Mock:** `docs/mockups/v08/G5d-slim.png` (earlier G5d bar; the RDs2 class chip has no mock in this repo).
+- **Mock:** RDs2 class chip / top bar: [top-bar-v7.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/v7/top-bar-v7.png), GO composite [v6-1col.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/page-v6/v6-1col.png), [v6-2col.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/page-v6/v6-2col.png). Classes panel: [frame-1.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/v7/frame-1.png), [frame-2.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/v7/frame-2.png), [frame-3.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/v7/frame-3.png). Earlier G5d bar: `docs/mockups/v08/G5d-slim.png`.
 
 ### F-SH-02 Dock
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since the first betas). The dock is Overview · Checklist · Settings (Settings replaced More in v0.8.0-beta.3).
@@ -67,10 +67,12 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.3).
 - **How to use it:** Tap = Undo. Press and slide down = Redo (the icon flips; a quick flick down also redo). Slide left = Cancel. A solid label over the chip says what releasing will do (“Nothing to redo” when there is none).
 - **Rules:** A one-time hint after the first undo: “Hold or swipe down to redo.” See F-SY-04 for what can be undone.
+- **Mock:** RDs2 Undo way 2: [board.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/undo-v2/board.png), [frame-1.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/undo-v2/frame-1.png), [frame-2.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/undo-v2/frame-2.png), [frame-3.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/undo-v2/frame-3.png), [frame-4.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/undo-v2/frame-4.png).
 
 ### F-SH-08 Shortcuts ＋
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.3).
 - **How to use it:** Tap ＋ to open Pending · 1/2 · Search straight down; tap outside or ✕ to close. Hold about 100 ms, slide and release to pick one.
+- **Mock:** RDs2 shortcuts ＋ (plus rotates to ✕): [board.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/shortcut-icons/board.png).
 
 ### F-SH-09 Phone Back
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.11).
@@ -138,7 +140,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 ### F-CL-02 Date headers
 - **Status:** LIVE on Beta v0.10.0-beta.1 (RDs2; the older glass column tabs are gone).
 - **How to use it:** Tap a date header to open the date sheet (F-DT-01). The count or topic under the date is a setting (F-ST-12).
-- **Mock:** `docs/mockups/v08/G5d-slim.png` (earlier glass column tabs).
+- **Mock:** RDs2 A5 table header: [A5-rest.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/header-v3/A5-rest.png), [A5-col2.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/header-v3/A5-col2.png); later locked header tint to the left edge: [360-night-1b-header-crop.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/header-tint-rail-beta.6/360-night-1b-header-crop.png). Earlier glass column tabs: `docs/mockups/v08/G5d-slim.png`.
 
 ### F-CL-03 Second date on the phone
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.3).
@@ -155,6 +157,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **What you see:** A letter strip on the left, ending above the dock. Letters that have no names are dimmed; the current letter is blue. On a short landscape screen, every other letter is shown. The old “move the rail to the other side” setting is gone.
 - **How to use it:** Tap or scrub a letter to jump to the first name with that letter. Settings › Appearance › Hide unavailable letters can hide empty letters.
 - **Data:** rail preference on this device.
+- **Mock:** RDs2 left A–Z rail (also in the A5 header mocks on F-CL-02): [360-night-1-checklist.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/header-tint-rail-beta.6/360-night-1-checklist.png), [360-night-1c-rail-scrub.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/header-tint-rail-beta.6/360-night-1c-rail-scrub.png).
 
 ### F-CL-06 Find a name (search in place)
 - **Status:** LIVE on Beta v0.10.0-beta.1 (RDs2: in the Names header, not a separate bar row).
@@ -179,6 +182,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **How to use it:** Open it by swiping up on the Checklist dock tab (the sheet follows the finger, opens past a short drag or on a quick flick, else snaps back; a tap stays a tab tap), the strip above the dock, or ⇧O. Close it by swiping down, Esc, ✕ or a tap outside.
 - **What you see:** One card per visible date (two side by side with 1|2 = 2): the day pill (amber when past), done/total, “+N since …” and Share.
 - **Rules:** A developer-only style picker (D4 · E1 · E2 · E3 · E4) lives in Settings › Developer options › QO card style, or hold the Quick overview title to step through them.
+- **Mock:** RDs2 QO cards (D4 default, E1–E4 as a dev toggle): [qo-card-v1/D4.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/qo-card-v1/D4.png), [qo-card-v2/D4.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/qo-card-v2/D4.png), [E1.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/qo-card-v2/E1.png), [E2.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/qo-card-v2/E2.png), [E3.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/qo-card-v2/E3.png), [E4.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/qo-card-v2/E4.png). Later locked fill (matches beta.5): [night-d4-card0.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/qo-fill-beta.7/night-d4-card0.png), [night-e1-card0.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/qo-fill-beta.7/night-e1-card0.png).
 
 ### F-CL-11 “+N since” cycle and Share sheet
 - **Status:** LIVE on Beta v0.10.0-beta.1.
@@ -350,6 +354,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.8.0-beta.5). Default is today’s look (all 100%).
 - **What you see:** Settings › Appearance › Display size (Standard / Compact / Custom), with Fine-tune sliders for Overall, Text, Row spacing, Tickboxes, Date headers and Navigation. Reset to default. Changes apply live.
 - **Rules:** Saved on this device only (not synced). Text never goes under a readable size; tickboxes and navigation keep a comfortable tap target.
+- **Mock:** RDs2 chip breathing room at every Display size: [beta5-night-standard.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/breathing-room-beta.5/beta5-night-standard.png), [beta5-day-standard.png](https://github.com/steph1420/agent-common/blob/main/handovers/lfps-sow/assets/locked-rds2-20261110/newer-locked/breathing-room-beta.5/beta5-day-standard.png).
 
 ### F-ST-12 Column dates and haptics
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.3).
