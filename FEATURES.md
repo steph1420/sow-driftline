@@ -1,6 +1,9 @@
 # Driftline: Features and how they connect
 
-This sheet is the single reference for what Driftline does. It lists every user-facing feature, its rules, the data it touches, and how the parts depend on each other.
+This sheet is the single reference for what Driftline does. It lists every user-facing feature, its rules, the data it touches, and how the parts depend on each other. It feeds three things:
+1. **Help file.** Read the "What you see" and "How to use it" lines.
+2. **Feature tour.** The tour order is at the end.
+3. **New features and debugging.** Use the "Rules", "Data" and "Mock" lines.
 
 **App:** Driftline Beta **v0.10.0-beta.1** (branch `feat/rds2`, 11 Nov 2026). Not on Stable yet. The live sheet is never used.
 
@@ -9,6 +12,8 @@ Status tags:
 - **Dormant** — built in the app, waiting for a step on the test copy (for example migrating to the op log).
 - **Locked not built** — agreed, not in this release.
 - **Deferred** — agreed, parked.
+
+Mock paths point to `docs/mockups/` in this repo; the source folders are `/workspace/sow-mockups/` on the build box. All mocks use made-up names only.
 
 House rules that apply to every feature:
 - Driftline works with the **test copy** sheet only. The live sheet is refused in code.
@@ -30,6 +35,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - Swipe sideways: next or previous subject in the current scope (stops at the ends unless loop is on).
 - **Rules:** Favourites, scope and loop are remembered on this device. LISTS shows only a disabled “+ New list” (see Locked not built).
 - **Data:** favourites and scope on this device; class and subject lists come from the sheet (or demo).
+- **Mock:** `docs/mockups/v08/G5d-slim.png` (earlier G5d bar; the RDs2 class chip has no mock in this repo).
 
 ### F-SH-02 Dock
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since the first betas). The dock is Overview · Checklist · Settings (Settings replaced More in v0.8.0-beta.3).
@@ -42,6 +48,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **How to use it:** Settings › Appearance › Theme.
 - **Rules:** Remembered on this device. Day uses calmer glows; text stays readable on the page and on cards.
 - **Data:** `prefs` on this device.
+- **Mock:** Day/Night pairs under `docs/mockups/` (every `*-day.png` and `*-night.png`).
 
 ### F-SH-04 Footer line
 - **Status:** LIVE on Beta v0.10.0-beta.1.
@@ -82,6 +89,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - date tabs: today and this week’s dates ahead (max 3; otherwise the first one ahead), the first underlined; ＋; All ›.
 - **Rules:** Cards with a date today come first; the order is otherwise stable. Weekday names are always generated from the date, never typed by hand.
 - **Data:** read-only from the current sheet (or demo) state.
+- **Mock:** `docs/mockups/v08/O2g-overview.png`
 
 ### F-OV-02 Tap a card or a date to open its checklist
 - **Status:** LIVE on Beta v0.10.0-beta.1.
@@ -97,16 +105,19 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.8.0-beta.2).
 - **What you see:** “KG-A · English HW”, “All dates · newest first”, ＋ Add date and (in the hold menu) Share; dates grouped by month and week (“This week · 2–8 Nov”) on a timeline. Today is blue with a Today tag, older dates with copies still to come in are amber, dates ahead are hollow with a dash, finished ones read “24 ✓”.
 - **How to use it:** All › on a card or All dates in the hold menu; tap a row to open that date; ‹ goes back to Overview. Hold a row (since v0.9.0-beta.12) for the date menu: Share, Open, Reschedule. The row itself has no share icon; a tap still opens the date.
+- **Mock:** `docs/mockups/v08/O2e-alldates.png`
 
 ### F-OV-05 + New date
 - **Status:** LIVE on Beta v0.10.0-beta.1.
 - **What you see:** ＋ on each Overview card, Add date in the hold menu and on All dates, and “＋ New” in the date sheet strip. New date is already set to the class’s next class day.
 - **Rules:** It never makes two sessions with the same label (CW/HW/Test) on the same day; it shows the collision note instead (F-DT-05). Classes come from the sheet. When connected, a new date reaches the sheet even before its first tick (since v0.9.0-beta.16).
+- **Mock:** `docs/mockups/v07b/add-phone-night.png`, `docs/mockups/v07b/dup-phone-night.png`, `docs/mockups/v07b/dates-phone-night.png`
 
 ### F-OV-06 Press and hold a card
 - **Status:** LIVE on Beta v0.10.0-beta.1.
 - **What you see:** Hold a card (about half a second) or right-click it: the card lifts, the page blurs, and a menu shows Share, All dates, Add date, Reschedule.
 - **Rules:** Moving the finger cancels the hold (scrolling stays free); the tap that ends a hold does not also open the card; Esc or a tap outside closes. Share and Reschedule act on the card’s current date. You can also share any date from Overview (since v0.9.0-beta.9).
+- **Mock:** `docs/mockups/v08/O2g-hold.png`
 
 ---
 
@@ -122,10 +133,12 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - Future dates show soft empty boxes.
   - The row flash after a jump fades once and clears itself (since v0.9.0-beta.11).
 - **Data:** ticks written through the one write path (F-SY-01).
+- **Mock:** `docs/mockups/v07d/late-blue-phone-night.png`, `docs/mockups/v07d/checklist-desktop-night.png`
 
 ### F-CL-02 Date headers
 - **Status:** LIVE on Beta v0.10.0-beta.1 (RDs2; the older glass column tabs are gone).
 - **How to use it:** Tap a date header to open the date sheet (F-DT-01). The count or topic under the date is a setting (F-ST-12).
+- **Mock:** `docs/mockups/v08/G5d-slim.png` (earlier glass column tabs).
 
 ### F-CL-03 Second date on the phone
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.3).
@@ -173,11 +186,13 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - “+N since 10:40” counts ticks since the app opened; tap to cycle to “this hour” (since the top of the IST hour) and “today” (since IST midnight). Three dots show which one.
   - Share opens a sheet: an editable message (Reset brings the list back), Copy, and WhatsApp · SMS · More where the device has them. (The Keep target was removed in v0.9.0-beta.10.) Date pills and template chips sit in one block and scroll sideways.
 - **Rules:** Ticks with no time are never counted. Over about 1500 characters it warns that WhatsApp may cut it off. Share buttons are off while the message is empty. Templates: F-TP-01.
+- **Mock:** `docs/mockups/v08/Q2e-share.png`, `docs/mockups/v08/Q3-since-cycle.png`
 
 ### F-CL-12 One-time gesture hints
 - **Status:** LIVE on Beta v0.10.0-beta.1.
 - **Rules:** Each hint shows once per device and is dismissible (swipe to tick, quick overview, hold on Overview cards, hold-to-redo, and any others the app still tracks). There is no permanent help text.
 - **Data:** hints on this device.
+- **Mock:** `docs/mockups/v061/hint-phone-night.png`
 
 ### F-CL-13 Sort names
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.9.0-beta.13).
@@ -205,6 +220,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **What you see:** A small pill above the dock. It appears **only** when the open session’s due time has passed.
 - **How to use it:** Tap the pill to switch between “Marking late submissions” (the default) and “Marking on back-date”.
 - **Rules:** The pill goes back to late mode when you open another date, except when you only quickly switch dates and return within a short window.
+- **Mock:** `docs/mockups/v07d/late-blue-phone-night.png`, `docs/mockups/v07d/back-blue-phone-night.png`, `docs/mockups/v07d/quick-blue-phone-night.png`
 
 ### F-LT-03 Late Submission toast
 - **Status:** LIVE on Beta v0.10.0-beta.1.
@@ -234,6 +250,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - When connected, Reschedule, + New date, topic edits, and Undo/Redo of them reach the sheet with the next save (since v0.9.0-beta.16).
   - If the sheet refuses a move (another phone already has that day), a bottom message says so and the date stays where it was, with its ticks (since v0.9.0-beta.17).
   - Restoring a snapshot taken before a date move restores the ticks on the date’s new day and no longer brings the old date back (since v0.9.0-beta.17).
+- **Mock:** `docs/mockups/v08/G5d-datepanel-dial3.png`. Older: `docs/mockups/v07g/untouched-phone-night.png`, `docs/mockups/v07g/untouched-phone-day.png`, `docs/mockups/v07g/edited-phone-night.png`, `docs/mockups/v07g/edited-phone-day.png`, `docs/mockups/v07g/topic-editing-phone-night.png`, `docs/mockups/v07g/cross-year-phone-night.png`, `docs/mockups/v07g/collision-phone-night.png`; `docs/mockups/v07f/changed-phone-day.png`, `docs/mockups/v07f/changed-phone-night.png`, `docs/mockups/v07f/default-phone-day.png`, `docs/mockups/v07f/default-phone-night.png`, `docs/mockups/v07f/year-expanded-phone-night.png`.
 
 ### F-DT-02 Wheels: Month | Date | Day
 - **Status:** LIVE on Beta v0.10.0-beta.1.
@@ -327,6 +344,7 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
   - **Backups:** Snapshots; Back up now.
   - **Admin:** Load a snapshot, Rewind to a time, Start new year, Past years (F-AD-*).
   - **App:** Updates; Developer options (Swipe to tick, Letter bubble, Past sessions (preview), QO card style, Release channel, and related toggles); About (version · Beta).
+- **Mock:** `docs/mockups/v08/S1-settings.png`, `docs/mockups/v08/S1-settings-day.png`
 
 ### F-ST-11 Display size
 - **Status:** LIVE on Beta v0.10.0-beta.1 (since v0.8.0-beta.5). Default is today’s look (all 100%).
@@ -345,11 +363,13 @@ The current look is the RDs2 checklist chrome (since v0.9.0-beta.3). The older G
 - **Status:** LIVE on Beta v0.10.0-beta.1 on the app side (since v0.8.0-beta.3). Syncing templates between devices needs the prefs actions on the test copy’s bridge; until then templates stay on the device.
 - **What you see:** Settings › Share templates: template pills, the template text with highlighted variables, “Tap to add” chips, a live preview, and Rename · Duplicate · Set default · Move · Delete · Restore default templates. A cloud when synced.
 - **Rules:** Seeds include Pending (default), Submitted, Completed, Not submitted. Templates are saved under their own key so the old app’s keys are never overwritten. Newer wins when they do sync; never on the live sheet.
+- **Mock:** `docs/mockups/v08/S2-share-template.png`
 
 ### F-SH-10 Session switch (developer preview)
 - **Status:** LIVE on Beta v0.10.0-beta.1 behind Developer options › Past sessions (preview), off by default. Demo data only until the sheet has past years. The official Past years tool is F-AD-05.
 - **What you see:** Overview header opens a Session sheet (this year, earlier years, “Past years are view-only”). A past year is amber and read-only, with a “Viewing … | Back to now” pill above the dock.
 - **Rules:** School years run April–March. Nothing can be written in a past year; sync updates are ignored and Back to now pulls again. Turning the flag off goes back to now.
+- **Mock:** `docs/mockups/v08/O3-session.png`, `docs/mockups/v08/O3-session-open.png`, `docs/mockups/v08/O3-session-past2.png`, `docs/mockups/v08/G5d-past.png`
 
 ---
 
